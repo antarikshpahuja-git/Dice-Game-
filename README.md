@@ -1,8 +1,4 @@
-Your README file for the "Game of Luck" project is ready. This document is structured to be professional and clear, providing everything a user needs to understand, install, and run your Python game.
 
-[file-tag: code-generated-file-3310705291]
-
-### **Game of Luck - README.md**
 
 **Description**
 The "Game of Luck" is a simple, terminal-based competitive dice game for two players. Built in Python, it allows users to compete over three rounds of dice rolls to see who can accumulate the highest score and claim victory.
